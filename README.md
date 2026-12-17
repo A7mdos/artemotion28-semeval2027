@@ -10,7 +10,7 @@ Code for our system paper *"a7mdos at SemEval-2027 Task 12: Language-Aware Text 
 |---|---|---|---|
 | ST1 text-only | macro-F1 (higher is better) | 0.550 | **0.589** |
 | ST1 multimodal | macro-F1 (higher is better) | 0.535 | **0.596** |
-| ST2 | log loss, bits (lower is better) | 0.795 | **0.710** |
+| ST2 | log loss, bits (lower is better) | 0.795 | **0.709** |
 | ST3 | cultural contrast (higher is better) | 0.448 | **0.465** |
 
 ## Systems
